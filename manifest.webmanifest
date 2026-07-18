@@ -1,0 +1,26 @@
+{
+  "name": "Nexa — POS & Business OS",
+  "short_name": "Nexa",
+  "description": "Offline-first Point of Sale and complete business management system. Your business, fully in control — even offline.",
+  "id": "/",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0C1526",
+  "theme_color": "#0C1526",
+  "lang": "en",
+  "dir": "auto",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icon-512.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "New Sale", "short_name": "POS", "url": "./index.html#/pos" },
+    { "name": "Dashboard", "short_name": "Dashboard", "url": "./index.html#/dashboard" },
+    { "name": "Add Product", "short_name": "Product", "url": "./index.html#/products" }
+  ]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <!-- Nexa "Signal N" app icon — badge radius 32% of size, mark 64% of size, centered -->
+  <defs>
+    <linearGradient id="badge-bg" x1="73" y1="37" x2="439" y2="475" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0e1830"/><stop offset="1" stop-color="#091020"/>
+    </linearGradient>
+    <linearGradient id="nexa-grad" x1="7" y1="29" x2="29" y2="7" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2f6bff"/><stop offset="0.6" stop-color="#2f9bff"/><stop offset="1" stop-color="#3fd8ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="506" height="506" rx="161" fill="url(#badge-bg)" stroke="rgba(90,150,255,0.28)" stroke-width="6"/>
+  <g transform="translate(92,92) scale(9.111)">
+    <path d="M9 27 V12 C9 9.4 12.2 8.2 13.9 10.2 L22.1 25.8 C23.8 27.8 27 26.6 27 24 V9" stroke="url(#nexa-grad)" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+    <circle cx="27" cy="9" r="2.6" fill="#3fd8ff"/>
+    <circle cx="27" cy="9" r="5" stroke="#3fd8ff" stroke-width="1" opacity="0.35" fill="none"/>
+  </g>
+</svg>

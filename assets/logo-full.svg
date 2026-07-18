@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 72" fill="none" role="img" aria-label="Nexa — POS & Business OS">
+  <!-- Nexa lockup: 56px badge + 16px gap + wordmark (Space Grotesk Bold 26px) -->
+  <defs>
+    <linearGradient id="lk-badge" x1="8" y1="4" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0e1830"/><stop offset="1" stop-color="#091020"/>
+    </linearGradient>
+    <linearGradient id="lk-grad" x1="14" y1="39" x2="36" y2="17" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2f6bff"/><stop offset="0.6" stop-color="#2f9bff"/><stop offset="1" stop-color="#3fd8ff"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0,8)">
+    <rect x="0.5" y="0.5" width="55" height="55" rx="17.5" fill="url(#lk-badge)" stroke="rgba(90,150,255,0.28)"/>
+    <g transform="translate(10,10)">
+      <path d="M9 27 V12 C9 9.4 12.2 8.2 13.9 10.2 L22.1 25.8 C23.8 27.8 27 26.6 27 24 V9" stroke="url(#lk-grad)" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+      <circle cx="27" cy="9" r="2.6" fill="#3fd8ff"/>
+      <circle cx="27" cy="9" r="5" stroke="#3fd8ff" stroke-width="1" opacity="0.35" fill="none"/>
+    </g>
+  </g>
+  <text x="72" y="38" font-family="'Space Grotesk', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.26" fill="#0F172A">Nexa</text>
+  <text x="72" y="54" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" fill="#8790A3">POS &amp; BUSINESS OS</text>
+</svg>
